@@ -1,5 +1,6 @@
 [
-  { "name": "1-start.jpg", "query": "?shot=start&seed=1" },
-  { "name": "2-play.jpg", "query": "?shot=play&seed=1" },
-  { "name": "3-end.jpg", "query": "?shot=end&seed=1" }
+  { "name": "1-title.jpg", "query": "?scene=title" },
+  { "name": "2-fight.jpg", "query": "?scene=fight" },
+  { "name": "3-special.jpg", "query": "?scene=special" },
+  { "name": "4-ko.jpg", "query": "?scene=ko" }
 ]
